@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul 11 - HTML, CSS, &amp; JavaScript</title>
+
+    <!-- 11.2.1.1.a External Style Sheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- 11.2.1.1.b Internal Style Sheet -->
+    <style>
+        body {
+            background-color: #faf4e6;
+            font-family: Arial, sans-serif;
+            margin: 24px;
+            color: #222222;
+        }
+
+        h1 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- 11.2.1.1.c Inline Style -->
+    <h1 style="color: #1e4e79; font-size: 30px;">Praktikum Web Programming - Modul 11</h1>
+    <hr>
+
+    <!-- 11.1.3 Heading & 11.2.4 Alignment of Text -->
+    <section>
+        <h1 class="align-center">Heading 1 (Center)</h1>
+        <h2 class="align-left">Heading 2 (Left)</h2>
+        <h3 class="align-right">Heading 3 (Right)</h3>
+        <h4>Heading 4</h4>
+        <h5>Heading 5</h5>
+        <h6>Heading 6</h6>
+    </section>
+
+    <!-- 11.1.4 Hyperlink -->
+    <section>
+        <p>
+            <a href="https://www.google.co.id" target="_blank" rel="noopener noreferrer">Visit Google</a>
+        </p>
+    </section>
+
+    <!-- 11.1.5 Tabel Dasar -->
+    <section>
+        <h2>Data Praktikan (Tabel Dasar)</h2>
+        <table class="data-table" width="80%" border="1">
+            <tr>
+                <th>Nama Lengkap</th>
+                <th>Kota Kelahiran</th>
+                <th>Age</th>
+            </tr>
+            <tr>
+                <td>Rere</td>
+                <td>Purwokerto</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>Budi</td>
+                <td>Jakarta</td>
+                <td>35</td>
+            </tr>
+            <tr>
+                <td>Andi</td>
+                <td>Semarang</td>
+                <td>52</td>
+            </tr>
+        </table>
+
+        <!-- 11.1.5 Tabel Merge Cell (rowspan & colspan) -->
+        <h2>Data Pendidikan (Tabel Colspan &amp; Rowspan)</h2>
+        <table class="data-table" width="80%" border="1">
+            <tr>
+                <th rowspan="2">Nama Lengkap</th>
+                <th colspan="2">Gelar Pendidikan</th>
+                <th rowspan="2">Age</th>
+            </tr>
+            <tr>
+                <th>Sarjana</th>
+                <th>Magister</th>
+            </tr>
+            <tr>
+                <td>Budi</td>
+                <td>S.Kom</td>
+                <td>M.Sc</td>
+                <td>35</td>
+            </tr>
+            <tr>
+                <td>Andi</td>
+                <td>S.SiKom</td>
+                <td>M.T</td>
+                <td>52</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- 11.1.6 Image -->
+    <section>
+        <h2>Image pada HTML</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Pitstone-windmill.600px.jpg" alt="Gambar Kincir Angin" width="40%">
+        <p>Ini Gambar Kincir Angin</p>
+    </section>
+
+    <!-- 11.1.7 Audio & Video Elemen -->
+    <section>
+        <h2>Audio &amp; Video HTML5</h2>
+        <div>
+            <audio controls>
+                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+        <br>
+        <div>
+            <video width="400" controls>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+            <p>
+                Video courtesy of
+                <a href="https://www.bigbuckbunny.org/" target="_blank" rel="noopener noreferrer">Big Buck Bunny</a>.
+            </p>
+        </div>
+    </section>
+
+    <!-- 11.1.8 Form -->
+    <section class="form-container">
+        <h1>Formulir Pendaftaran Praktikan</h1>
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="nama_id">Nama:</label>
+                <input type="text" name="nama_input" id="nama_id" placeholder="Input Nama" value="Praktikan" readonly>
+            </div>
+            <div class="form-group">
+                <label for="uname_id">Username:</label>
+                <input type="text" name="uname_input" id="uname_id" placeholder="Input Username" value="Praktikum" disabled>
+            </div>
+            <div class="form-group">
+                <label for="password_id">Password:</label>
+                <input type="password" name="password_input" id="password_id" placeholder="Input Password">
+            </div>
+            <div class="form-group">
+                <label for="email_id">Email:</label>
+                <input type="email" name="email_input" id="email_id" placeholder="Input Email">
+            </div>
+            <fieldset>
+                <legend>Jenis Kelamin</legend>
+                <div>
+                    <input type="radio" name="jk_input" id="pria" value="Pria">
+                    <label for="pria">Pria</label>
+                </div>
+                <div>
+                    <input type="radio" name="jk_input" id="wanita" value="Wanita">
+                    <label for="wanita">Wanita</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Hobi</legend>
+                <div>
+                    <input type="checkbox" name="hobi_input" id="renang" value="Renang">
+                    <label for="renang">Renang</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="hobi_input" id="bersepeda" value="Bersepeda">
+                    <label for="bersepeda">Bersepeda</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="hobi_input" id="memancing" value="Memancing">
+                    <label for="memancing">Memancing</label>
+                </div>
+            </fieldset>
+            <div class="form-group">
+                <label for="jp_id">Jenjang Pendidikan:</label>
+                <select name="jp_input" id="jp_id">
+                    <option value="" selected>------Pilih------</option>
+                    <option value="D3">Tamat D3</option>
+                    <option value="S1">Tamat S1</option>
+                    <option value="S2">Tamat S2</option>
+                    <option value="S3">Tamat S3</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="kritik_saran">Kritik &amp; Saran:</label>
+                <textarea id="kritik_saran" name="kritik_saran" rows="5"></textarea>
+            </div>
+            <div class="form-actions">
+                <button type="button" class="btn-cancel">Cancel</button>
+                <button type="submit" class="btn-submit">Submit</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- 11.2.1.2 Selector, 11.2.2 Font Properties, 11.2.5 Colors, & 11.2.6 Span dan Div -->
+    <section>
+        <h2>Penerapan Selector, Font, Colors, Div &amp; Span</h2>
+        <p id="para1">Contoh paragraf menggunakan Selector ID (#para1).</p>
+        <p class="center">Contoh paragraf menggunakan Selector Class (p.center).</p>
+        <p class="example">Contoh penerapan font properties &amp; Hex color (#2F3CDF).</p>
+
+        <div class="section1">
+            <p>Content of <span class="mark">Property</span></p>
+        </div>
+    </section>
+
+    <!-- 11.2.3 List Properties -->
+    <section>
+        <h3>List of Property</h3>
+        <ol type="1">
+            <li>Indoor
+                <ul class="listsatu" type="circle">
+                    <li>Sofa</li>
+                </ul>
+                <ul type="disc">
+                    <li>Tanaman Hias</li>
+                </ul>
+                <ul type="square">
+                    <li>Lampu Baca</li>
+                </ul>
+                <ul type="none">
+                    <li>Rak Buku</li>
+                </ul>
+            </li>
+            <li>Outdoor
+                <ol class="listdua" type="A">
+                    <li>Payung Pantai</li>
+                </ol>
+                <ol type="a">
+                    <li>Ayunan</li>
+                </ol>
+                <ol type="I">
+                    <li>Kursi Taman</li>
+                </ol>
+                <ol type="i">
+                    <li>Lampu Taman</li>
+                </ol>
+            </li>
+        </ol>
+    </section>
+
+    <!-- 11.3 JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

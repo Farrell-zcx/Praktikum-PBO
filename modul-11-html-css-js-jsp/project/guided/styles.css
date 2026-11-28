@@ -1,0 +1,133 @@
+/* 11.2 CSS - External Style Sheet (styles.css) */
+
+section {
+    margin-bottom: 28px;
+}
+
+/* Tabel (11.1.5) */
+.data-table {
+    border-collapse: collapse;
+    margin-bottom: 16px;
+    background-color: #ffffff;
+}
+
+.data-table th,
+.data-table td {
+    padding: 8px 12px;
+}
+
+.data-table th {
+    background-color: hsl(210, 45%, 88%);
+}
+
+/* 11.2.1.2 Selector dengan ID dan Class */
+#para1 {
+    text-align: center;
+    color: red;
+}
+
+p.center {
+    text-align: center;
+    color: crimson;
+}
+
+/* 11.2.2 Font Properties & 11.2.5 Hex Color */
+p.example {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    color: #2F3CDF;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* 11.2.3 List Properties */
+ul.listsatu {
+    background-color: tomato;
+    margin: 10px 5px 10px 5px;
+    list-style-type: lower-alpha;
+    list-style-position: inside;
+    padding: 6px 10px;
+}
+
+ol.listdua {
+    background-color: lightblue;
+    list-style-type: lower-roman;
+    padding: 5px 5px 15px 15px;
+    list-style-position: inside;
+}
+
+/* 11.2.4 Alignment of Text */
+.align-center {
+    text-align: center;
+}
+
+.align-left {
+    text-align: left;
+}
+
+.align-right {
+    text-align: right;
+}
+
+/* 11.2.5 Colors (RGBA) & Styling Form (11.1.8) */
+.form-container {
+    max-width: 520px;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 20px 24px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+.form-group {
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 6px 8px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+}
+
+fieldset {
+    margin-bottom: 12px;
+    border: 1px solid #aaaaaa;
+    border-radius: 4px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.btn-cancel {
+    padding: 6px 14px;
+    cursor: pointer;
+}
+
+.btn-submit {
+    padding: 6px 14px;
+    background-color: rgba(32, 85, 160, 0.9);
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* 11.2.6 Span dan Div */
+.section1 {
+    background-color: lightgrey;
+    padding: 10px 5px 10px 5px;
+}
+
+.mark {
+    background-color: tomato;
+    font-style: italic;
+    font-weight: bold;
+    padding: 10px 10px 10px 10px;
+}

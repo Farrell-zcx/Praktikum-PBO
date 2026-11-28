@@ -1,0 +1,150 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+    line-height: 1.6;
+    margin: 0;
+    padding: 24px;
+}
+
+.container {
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+/* 1. Judul utama rata tengah */
+h1 {
+    text-align: center;
+    color: #1f3b5c;
+    margin-bottom: 24px;
+}
+
+h2 {
+    color: #2c4a6e;
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+/* 2. Tabel rapi: judul kolom berlatar warna berbeda & setiap sel memiliki ruang di dalamnya */
+.tabel-model {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.tabel-model th,
+.tabel-model td {
+    border: 1px solid #cbd5e1;
+    padding: 12px 16px;
+}
+
+.tabel-model th {
+    background-color: #dbeafe;
+    color: #1e3a5f;
+    text-align: center;
+}
+
+.tabel-model td.angka {
+    text-align: center;
+}
+
+/* 3. Baris model terbaik: latar hijau muda & huruf tebal dengan ID selector (1 elemen spesifik) */
+#model-terbaik {
+    background-color: #d4edda;
+    font-weight: bold;
+}
+
+/* 4. Kata "terbaik" pada kesimpulan: latar kuning & huruf miring tanpa memecah baris */
+.highlight-terbaik {
+    background-color: #fff176;
+    font-style: italic;
+    padding: 1px 5px;
+    border-radius: 3px;
+}
+
+.hasil-js {
+    background-color: #f8fafc;
+    border-left: 4px solid #3b82f6;
+    padding: 8px 14px;
+    margin: 14px 0;
+}
+
+.hasil-js p {
+    margin: 4px 0;
+    font-weight: bold;
+}
+
+a {
+    color: #1d4ed8;
+}
+
+/* 5. Kotak form: latar abu-abu muda dengan ruang di dalam (padding) & jarak ke elemen lain (margin) */
+.form-kotak {
+    background-color: #f1f3f5;
+    padding: 22px 26px;
+    margin: 28px 0;
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+}
+
+.form-kotak h2 {
+    margin-top: 0;
+}
+
+.form-baris {
+    margin-bottom: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.label-utama,
+.form-fieldset legend {
+    font-weight: bold;
+}
+
+.form-baris input[type="text"],
+.form-baris select {
+    padding: 8px 10px;
+    border: 1px solid #adb5bd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.form-fieldset {
+    margin-bottom: 14px;
+    padding: 10px 14px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+.pilihan-item {
+    margin-bottom: 6px;
+}
+
+.form-tombol {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.btn-reset,
+.btn-submit {
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-reset {
+    background-color: #ffffff;
+    border: 1px solid #adb5bd;
+    color: #333333;
+}
+
+.btn-submit {
+    background-color: #1f4e79;
+    border: none;
+    color: #ffffff;
+}
