@@ -40,3 +40,6 @@ desktop.ini
 .project
 .classpath
 .settings/
+
+# Local Runtime Tools (e.g. Apache Tomcat)
+**/tools/
